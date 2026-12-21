@@ -1,7 +1,7 @@
 # Queue Management System for an Indonesian Bank: Case Study
 
 > Ticket kiosk, teller panel, waiting-room TV and spoken announcements for bank branches.
-> Built with Django between October and December 2026. In active use at one branch and three cash offices, with 7 counters serving about 500 to 600 customers a day.
+> Built with Django between October and December 2026. In active use at five offices, with 7 counters serving about 500 to 600 customers a day.
 > The source code is private because it belongs to the client. This page describes the problem, the design and the results.
 
 **Stack:** Python, Django 6, PostgreSQL, server-rendered HTML with plain JavaScript, Web Audio API, Web Workers, Waitress behind Caddy on Windows Server.
@@ -45,7 +45,7 @@ An earlier trial, built on Google Apps Script, failed in the one place customers
 
 ## Results
 
-- **About 500 to 600 customers a day** across 7 counters (6 of them teller counters), at one branch and three cash offices.
+- **About 500 to 600 customers a day** across 7 counters (6 teller, 1 customer service) in five offices: the head office, one branch and three cash offices.
 - In an automated browser test, an announcement started within about one second of the teller pressing the button.
 - 102 automated tests cover ticketing, the teller workflow, announcements, permissions, security and reports.
 - About 2,000 lines of application Python, plus templates, styles and JavaScript without a front-end framework.
